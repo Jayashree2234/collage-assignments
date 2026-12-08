@@ -1,0 +1,12 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "My First Blog",
+      "content": "Welcome to my first blog application. This is a sample blog post created using React.",
+      "image": "",
+      "video": "",
+      "createdAt": "2026-11-23"
+    }
+  ]
+}

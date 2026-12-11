@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-import Navbar from "./components/Navbar";
-import MovieCard from "./components/MovieCard";
-import MovieDetails from "./components/MovieDetails";
+import Navbar from "./component/Navbar";
+import MovieCard from "./component/MovieCard";
+import MovieDetails from "./component/MovieDetails";
 
 import "./App.css";
 

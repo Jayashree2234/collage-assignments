@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-import Navbar from "./component/Navbar";
-import MovieCard from "./component/MovieCard";
-import MovieDetails from "./component/MovieDetails";
+import Navbar from "./component/Navbar.jsx";
+import MovieCard from "./component/movieCard.jsx";
+import MovieDetails from "./component/MovieDetails.jsx";
 
 import "./App.css";
 
@@ -30,7 +30,7 @@ function App() {
     if (e) e.preventDefault();
 
     if (!API_KEY) {
-      setError("API Key missing! Please check your .env file.");
+      setError("API Key missing! Please check Environment Variables.");
       return;
     }
 
@@ -52,8 +52,8 @@ function App() {
             apikey: API_KEY,
             s: search.trim(),
             page: pageNumber,
-            type: "movie",
-          },
+            type: "movie"
+          }
         }
       );
 
@@ -78,6 +78,7 @@ function App() {
 
       setMovies([]);
       setTotalResults(0);
+
     } finally {
       setLoading(false);
     }
@@ -95,8 +96,8 @@ function App() {
           params: {
             apikey: API_KEY,
             i: id,
-            plot: "full",
-          },
+            plot: "full"
+          }
         }
       );
 
@@ -108,11 +109,13 @@ function App() {
 
     } catch (err) {
       console.error("Movie Details Error:", err);
+
       setError(
         err.response?.data?.Error ||
         err.message ||
         "Unable to load movie details."
       );
+
     } finally {
       setLoading(false);
     }

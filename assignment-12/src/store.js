@@ -2,7 +2,7 @@ import { configureStore } from "@reduxjs/toolkit";
 
 import productsReducer from "./features/productsSlice.js";
 import cartReducer from "./features/cart/cartSlice.js";
-import authReducer from "./features/auth/authSlice.js";
+import authReducer from "./features/auth/authslice.js";
 import ordersReducer from "./features/orders/ordersSlice.js";
 
 // Load saved cart from localStorage
